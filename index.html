@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruleta Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Análisis de Tiradas de Ruleta</h1>
+        <div class="input-group">
+            <input type="number" id="numeroInput" placeholder="Ingresa un número">
+            <button id="agregarBtn">Agregar número</button>
+        </div>
+        <div class="counters">
+            <p>Contador 1: <span id="contador1">0</span></p>
+            <p>Contador 2: <span id="contador2">0</span></p>
+        </div>
+        <div class="lista-container">
+            <h2>Números Tirados</h2>
+            <ul id="listaTiradas"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

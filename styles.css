@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+.container {
+    background-color: #fff;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    color: #007aff;
+    margin-bottom: 1em;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5em;
+}
+
+#numeroInput {
+    flex-grow: 1;
+    padding: 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+#agregarBtn {
+    padding: 0.8em 1.5em;
+    background-color: #007aff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+#agregarBtn:hover {
+    background-color: #005bb5;
+}
+
+.counters {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.2em;
+    margin-bottom: 2em;
+    padding: 1em;
+    background-color: #e9ecef;
+    border-radius: 8px;
+}
+
+.lista-container {
+    border-top: 2px solid #ddd;
+    padding-top: 1.5em;
+    text-align: left;
+}
+
+h2 {
+    color: #555;
+    margin-top: 0;
+}
+
+#listaTiradas {
+    list-style-type: none;
+    padding: 0;
+    max-height: 250px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+#listaTiradas li {
+    padding: 0.8em;
+    border-bottom: 1px solid #eee;
+}
+
+#listaTiradas li:last-child {
+    border-bottom: none;
+}
+
